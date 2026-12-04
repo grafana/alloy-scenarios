@@ -12,7 +12,7 @@ services:
 
   # Pyroscope for continuous profiling storage and visualization
   pyroscope:
-    image: grafana/pyroscope:2.1.1@sha256:c8ad9891fc8562c794c946883c8324b7e48f4eda58d243387c7b6254f9f061fb
+    image: grafana/pyroscope:2.5.0@sha256:113228a4b093d099a9dda2f345e55316865d2e9486dc21d5f03ce29035ebaa30
     ports:
       - 4040:4040
 
