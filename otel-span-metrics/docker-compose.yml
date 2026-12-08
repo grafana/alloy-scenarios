@@ -64,7 +64,7 @@ services:
       - memcached
 
   memcached:
-    image: memcached:1.6@sha256:2046d6d2eb7cbd59470b533a101cbd67def3e718b04eb72478306dbc804a3171
+    image: memcached:1.6@sha256:bb8bea16b4cd536df6d0953ee213ab00efcc9a054b3119992a7f57ba13aa91ff
     container_name: memcached
     ports:
       - "11211:11211"
